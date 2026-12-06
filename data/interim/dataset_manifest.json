@@ -1,0 +1,181 @@
+{
+  "random_seed": 42,
+  "policy_documents": [
+    {
+      "filename": "aurorastay_booking_terms_and_cancellation_policy.pdf",
+      "path": "data\\raw\\aurorastay_booking_terms_and_cancellation_policy.pdf",
+      "size_bytes": 13278,
+      "sha256": "a4102254bb36c5c542e0cd661f1fd1c83744d02cbf9f1724ee633f068e621e8f"
+    },
+    {
+      "filename": "aurorastay_guest_conduct_accessibility_and_resolution_guidelines.pdf",
+      "path": "data\\raw\\aurorastay_guest_conduct_accessibility_and_resolution_guidelines.pdf",
+      "size_bytes": 13875,
+      "sha256": "992165cf99aece93d3b9ae0cfea0aa2346394f3069a21bcf1a5137fd64e445ad"
+    },
+    {
+      "filename": "aurorastay_refunds_and_additional_charges_guide.pdf",
+      "path": "data\\raw\\aurorastay_refunds_and_additional_charges_guide.pdf",
+      "size_bytes": 11504,
+      "sha256": "2429e09c90d8e7a8ba2c9d4427d204238f8dc84faaad8284fdd880497087dfcf"
+    },
+    {
+      "filename": "aurorastay_room_and_property_information.pdf",
+      "path": "data\\raw\\aurorastay_room_and_property_information.pdf",
+      "size_bytes": 13169,
+      "sha256": "86512b2ad3c68ab6ede9da1a1a8524a3b677eb5f3ffc719c1304a346243a7310"
+    }
+  ],
+  "evaluation_queries": [
+    {
+      "split": "evaluation",
+      "row_index": 0,
+      "question": "What time can I check in at ASH-CHI Loop, and when do I need to be out?",
+      "expected_answer": "ASH-CHI Loop lists standard check-in at 3:00 PM and check-out at 12:00 PM local property time. Early check-in and late checkout are subject to availability and approval.",
+      "relevant_context": "Room and Property Information Guide | Section 2, Arrival, departure, and access | ASH-CHI Loop standard check-in is 3:00 PM and standard check-out is 12:00 PM local property time. Early arrival is subject to availability and is not guaranteed. Late departure is subject to availability and may incur a fee."
+    },
+    {
+      "split": "evaluation",
+      "row_index": 1,
+      "question": "I have a flexible reservation for next Friday. How late can I cancel without being charged?",
+      "expected_answer": "A flexible reservation can normally be canceled by 6:00 PM local property time one day before arrival without a room charge. A later cancellation or no-show may be charged one night plus applicable tax.",
+      "relevant_context": "Booking Terms and Cancellation Policy | Section 2, Rate plan rules | Flexible rates can be canceled by 6:00 PM local property time one day before arrival. Later cancellation or no-show is one night plus applicable tax. The reservation confirmation controls if it states a different rule."
+    },
+    {
+      "split": "evaluation",
+      "row_index": 2,
+      "question": "I am staying at ASH-MIA Brickell with a dog on an Advance Purchase rate. What will the dog cost, and can I cancel for a refund?",
+      "expected_answer": "ASH-MIA Brickell lists a $100 pet fee per stay for a non-service animal, subject to the property's pet limits. An Advance Purchase rate is generally non-refundable and non-changeable, so a refund is not normally available unless the confirmation, law, a documented system error, or an approved service recovery creates an exception.",
+      "relevant_context": "Room and Property Information Guide | Section 5, Property-specific matrix | ASH-MIA Brickell lists a $100 pet fee per stay and allows up to 2 pets. <> Booking Terms and Cancellation Policy | Section 2, Rate plan rules | Advance Purchase rates are charged in full at booking and are generally non-refundable and non-changeable except where the confirmation, law, or an approved exception permits a different result. <> Refunds and Additional Charges Guide | Section 2, Common refund scenarios | Advance Purchase refunds require verification of the confirmation terms, payment capture, manager approval, and the reason for an exception."
+    },
+    {
+      "split": "evaluation",
+      "row_index": 3,
+      "question": "How much could AuroraStay charge if a guest smokes or vapes in a room?",
+      "expected_answer": "The internal baseline is up to $250, subject to evidence, the guest agreement, applicable law, and the property's approved fee. Staff should not apply it based on unclear facts or odor alone, and the guest should receive the charge basis and dispute channel.",
+      "relevant_context": "Refunds and Additional Charges Guide | Section 3, Additional charges | Smoking or vaping remediation is up to $250 baseline when credible evidence shows smoking or vaping in a prohibited room or indoor area. The guest should be told the rule, evidence category, charge basis, and dispute channel. The amount is an internal baseline and a property may publish a different approved amount."
+    },
+    {
+      "split": "evaluation",
+      "row_index": 4,
+      "question": "I have a service dog at ASH-BOS Harbor. Do I pay the pet fee, and what can the front desk ask me?",
+      "expected_answer": "No. A service animal is not a pet under the ADA and is not subject to a pet fee. If the need is not obvious, staff may ask only whether the animal is required because of a disability and what work or task it has been trained to perform. They should not request a certificate or medical record.",
+      "relevant_context": "Room and Property Information Guide | Section 4, Parking, pets, and service animals | Service animals are not pets under the ADA and are not subject to a pet fee. Staff may ask only the two permitted questions when the disability-related need is not obvious. <> Guest Conduct, Accessibility, Safety, and Resolution Guidelines | Section 3, Accessibility and service animals | Staff must not demand a service animal certificate, vest, or medical record as a condition of entry."
+    },
+    {
+      "split": "evaluation",
+      "row_index": 5,
+      "question": "For ASH-SEA Pike, is breakfast included and what should I budget for parking?",
+      "expected_answer": "ASH-SEA Pike lists breakfast as included with the room. It has no on-site parking, but a partner garage is listed at $38 per night. Confirm the live property profile before quoting the guest.",
+      "relevant_context": "Room and Property Information Guide | Section 5, Property-specific matrix | ASH-SEA Pike has no on-site parking, a partner garage at $38 per night, and breakfast included with the room. <> Refunds and Additional Charges Guide | Section 5, Property-specific charge examples | Parking at ASH-SEA Pike is listed as $38 per night at the partner garage and breakfast is listed as included."
+    },
+    {
+      "split": "evaluation",
+      "row_index": 6,
+      "question": "I booked AuroraStay Austin North. Is there a pool, and can I reserve a cabana?",
+      "expected_answer": "The provided policies do not include an Austin North property profile or cabana information, so the pool and cabana availability cannot be confirmed from these documents. Check the live property profile or contact the property team rather than guessing.",
+      "relevant_context": "Room and Property Information Guide | Section 3, Guest amenities and services | Fitness and pool service is available only where listed in the property profile. Hours, reservations, and closures vary by property. <> Room and Property Information Guide | Section 5, Property-specific matrix | The reference matrix covers ASH-ATL Midtown, ASH-BOS Harbor, ASH-CHI Loop, ASH-DEN Union, ASH-MIA Brickell, and ASH-SEA Pike. It does not state a pool or cabana rule for Austin North."
+    },
+    {
+      "split": "evaluation",
+      "row_index": 7,
+      "question": "I checked out yesterday and my card still shows a pending incidental hold. Was I charged twice?",
+      "expected_answer": "Not necessarily. An incidental authorization is a temporary hold, not a final charge. After checkout, AuroraStay releases the unused amount, but the card issuer controls when the pending status disappears. Confirm the final folio first, then contact the issuer if the pending status lasts beyond its normal timeframe.",
+      "relevant_context": "Refunds and Additional Charges Guide | Section 4, Incidentals authorization and release | A pending incidental authorization can reduce available credit without being a posted charge. After the folio is settled, the property sends a release for the unused amount, but the card issuer controls how quickly the pending status disappears. A pending authorization is not evidence of a second final charge."
+    },
+    {
+      "split": "evaluation",
+      "row_index": 8,
+      "question": "The room next door has been loud since midnight. What is AuroraStay supposed to do?",
+      "expected_answer": "Quiet hours are 10:00 PM to 7:00 AM local property time. Staff should address the concern when safe, document the complaint, and escalate repeat or serious disturbances to the manager on duty. Immediate threats or violence require emergency services.",
+      "relevant_context": "Guest Conduct, Accessibility, Safety, and Resolution Guidelines | Section 2, Core conduct rules | Quiet hours are 10:00 PM to 7:00 AM local property time. Staff should contact the room when safe, document the complaint, and escalate repeat or serious disturbances. <> Guest Conduct, Accessibility, Safety, and Resolution Guidelines | Section 1, Purpose and guest standard | Call 911 for an immediate threat to life, serious injury, fire, active violence, or suspected crime in progress."
+    },
+    {
+      "split": "evaluation",
+      "row_index": 9,
+      "question": "I canceled my flexible booking after the deadline and now see a one-night charge. Can someone still refund it?",
+      "expected_answer": "The baseline allows the property to retain one night plus applicable tax for a late cancellation. A manager may approve an exception for a documented service failure, duplicate booking, verified system error, or another approved service recovery, but staff should not promise a refund before reviewing the reservation and getting the required approval.",
+      "relevant_context": "Booking Terms and Cancellation Policy | Section 2, Rate plan rules | A flexible reservation canceled after 6:00 PM local property time one day before arrival or treated as a no-show may be charged one night plus applicable tax. <> Booking Terms and Cancellation Policy | Section 3, Changes, no-shows, and special circumstances | A manager may approve a one-time exception for a documented service failure, duplicate booking, verified system error, or other approved service recovery. <> Refunds and Additional Charges Guide | Section 2, Common refund scenarios | Late cancellation refunds require verification of the exact time, property time zone, guest notice, and any approved exception."
+    }
+  ],
+  "test_queries": [
+    {
+      "split": "test",
+      "row_index": 0,
+      "question": "I booked through an online travel agency. Who handles my cancellation and refund?",
+      "expected_answer": "The agency may process the charge and cancellation. AuroraStay should confirm the agency's terms and should not promise that the hotel can reverse an agency charge directly. Check the booking channel and reservation terms first.",
+      "relevant_context": "Booking Terms and Cancellation Policy | Section 3, Changes, no-shows, and special circumstances | For reservations made through an online travel agency, the agency may process the charge and cancellation. AuroraStay should confirm the agency's terms and avoid promising that the hotel can reverse an agency charge directly."
+    },
+    {
+      "split": "test",
+      "row_index": 1,
+      "question": "Does a member discount automatically mean I can cancel for free?",
+      "expected_answer": "No. A member discount does not by itself make a rate flexible. Use the cancellation line shown for the specific offer or confirmation.",
+      "relevant_context": "Booking Terms and Cancellation Policy | Section 2, Rate plan rules | Member or promotional rates follow the offer terms shown at booking. A member discount does not by itself make a rate flexible. Staff must read the cancellation line rather than relying on the promotional name."
+    },
+    {
+      "split": "test",
+      "row_index": 2,
+      "question": "How many people can stay in a Double Queen room?",
+      "expected_answer": "A Double Queen room typically has two queen beds and can accommodate up to 4 guests, subject to fire code and the property's occupancy limit. Recheck the room and rate if the group size changes.",
+      "relevant_context": "Room and Property Information Guide | Section 1, Room types and occupancy | A Double Queen room typically has two queen beds and up to 4 guests, subject to fire code and property limits. Occupancy limits follow the property profile, local fire and building requirements, and posted room capacity."
+    },
+    {
+      "split": "test",
+      "row_index": 3,
+      "question": "What exactly is included in an Accessible King room?",
+      "expected_answer": "The guide describes an Accessible King as a king room with selected accessible features, but the exact features vary by room and property. Ask which feature is needed and confirm the live room and property profile instead of assuming every accessible feature is present.",
+      "relevant_context": "Room and Property Information Guide | Section 1, Room types and occupancy | An Accessible King has a king bed with selected accessible features. Guests should ask which features are needed because an accessible room is not a medical accommodation package. <> Room and Property Information Guide | Section 6, Accessibility and guest requests | Staff should record the requested feature and confirm what the property can provide."
+    },
+    {
+      "split": "test",
+      "row_index": 4,
+      "question": "I am driving to Atlanta, and my friend is driving to Miami. What are the parking fees at those two hotels?",
+      "expected_answer": "ASH-ATL Midtown lists self parking at $28 per night. ASH-MIA Brickell lists valet parking at $55 per night. Parking charges are separate from the room rate unless the confirmation says otherwise, and the live property profile controls.",
+      "relevant_context": "Room and Property Information Guide | Section 5, Property-specific matrix | ASH-ATL Midtown lists self parking at $28 per night. ASH-MIA Brickell lists valet parking at $55 per night. <> Refunds and Additional Charges Guide | Section 3, Additional charges | Parking is a property-specific nightly charge. Staff should quote the type, nightly amount, tax, and whether in-and-out access is included."
+    },
+    {
+      "split": "test",
+      "row_index": 5,
+      "question": "Is breakfast free at the Miami Brickell property?",
+      "expected_answer": "Not automatically. ASH-MIA Brickell lists breakfast at $24 per person. Check whether the guest's rate plan includes breakfast before saying it is free.",
+      "relevant_context": "Room and Property Information Guide | Section 5, Property-specific matrix | ASH-MIA Brickell lists breakfast at $24 per person. Breakfast may be included, paid, or unavailable depending on the property and rate plan. <> Refunds and Additional Charges Guide | Section 5, Property-specific charge examples | ASH-MIA Brickell breakfast is listed at $24 per person."
+    },
+    {
+      "split": "test",
+      "row_index": 6,
+      "question": "Can I move my Advance Purchase reservation to next month?",
+      "expected_answer": "Advance Purchase rates are generally non-refundable and non-changeable. Do not promise a date change. Review the confirmation and escalate only if a documented contract, system error, legal requirement, or approved service recovery may apply.",
+      "relevant_context": "Booking Terms and Cancellation Policy | Section 2, Rate plan rules | Advance Purchase reservations are generally non-refundable and non-changeable except where the confirmation, law, or an approved service recovery permits an exception. Staff should not promise a refund and should escalate documented extraordinary circumstances to a manager."
+    },
+    {
+      "split": "test",
+      "row_index": 7,
+      "question": "I need to leave at 2 PM from Denver. What happens if the hotel approves late checkout?",
+      "expected_answer": "Late departure at ASH-DEN Union is subject to availability and may incur a fee. The front desk or manager should record the approved departure time and fee. A departure after the approved time may create a full-night charge.",
+      "relevant_context": "Room and Property Information Guide | Section 2, Arrival, departure, and access | Late departure is subject to availability and may incur a fee. Staff must confirm the property time and any approved fee before promising an extension. <> Refunds and Additional Charges Guide | Section 3, Additional charges | A late checkout charge applies when the guest receives an approved departure extension. The property should confirm the new time and exact fee before approval."
+    },
+    {
+      "split": "test",
+      "row_index": 8,
+      "question": "My dog is not a service animal. What is the pet charge at ASH-CHI Loop?",
+      "expected_answer": "ASH-CHI Loop lists a pet fee of $50 per night, capped at $150 per stay, for a non-service animal. Other pet limits and room restrictions may apply, so verify the live property profile.",
+      "relevant_context": "Room and Property Information Guide | Section 5, Property-specific matrix | ASH-CHI Loop lists a $50 per night pet fee with a $150 stay cap. Pet rules are property-specific and may include room restrictions and number limits. <> Guest Conduct, Accessibility, Safety, and Resolution Guidelines | Section 3, Accessibility and service animals | An animal that does not meet the ADA service animal definition follows the property's pet policy unless another law or approved accommodation applies."
+    },
+    {
+      "split": "test",
+      "row_index": 9,
+      "question": "The pending hold on my card is larger than the final bill. When will I get the difference back?",
+      "expected_answer": "AuroraStay releases the unused portion after the folio is settled, but the card issuer controls when the pending authorization disappears. The hotel cannot guarantee a same-day release. Confirm the final folio and contact the issuer if the pending status persists beyond its normal timeframe.",
+      "relevant_context": "Refunds and Additional Charges Guide | Section 4, Incidentals authorization and release | The property may authorize an amount for anticipated incidentals. After checkout, the unused amount is released, but the card issuer controls the timing of the pending hold. A pending authorization is not a second final charge."
+    }
+  ],
+  "thresholds": {
+    "faithfulness_min": 0.85,
+    "contextual_recall_min": 0.8,
+    "contextual_precision_min": 0.75,
+    "answer_relevancy_min": 0.75,
+    "auto_answer_min": 0.75,
+    "confident_share_min": 0.5
+  }
+}
